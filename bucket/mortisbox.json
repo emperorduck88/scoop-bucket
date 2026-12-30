@@ -1,12 +1,12 @@
 {
-  "version": "0.7.9",
+  "version": "0.7.10",
   "description": "Lightweight (~4MB), offline-first, portable desktop toolbox for Windows & macOS — screenshot, native OCR, high-FPS screen/audio recorder, mini video editor, clipboard & notes.",
   "homepage": "https://github.com/emperorduck88/MortisBox",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/emperorduck88/MortisBox/releases/download/v0.7.9/MortisBox_0.7.9_x64-portable.zip",
-      "hash": "44136620826e32bab6f8ec863e7ef5d9b2dd8dfcfe438b7723e63ce3314a3f4d"
+      "url": "https://github.com/emperorduck88/MortisBox/releases/download/v0.7.10/MortisBox_0.7.10_x64-portable.zip",
+      "hash": "f3100c3776b57350ba440890368940c9dd55e279c66e84700d49bdb80ff48934"
     }
   },
   "bin": "MortisBox.exe",
